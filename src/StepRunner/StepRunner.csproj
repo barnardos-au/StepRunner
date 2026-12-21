@@ -19,7 +19,7 @@
 
     <ItemGroup>
         <PackageReference Include="ServiceStack.Text.Core" Version="5.7.0" />
-        <PackageReference Include="YamlDotNet" Version="8.0.0" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
     <ItemGroup>
